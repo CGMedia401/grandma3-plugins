@@ -835,7 +835,9 @@ local function ensurePinkColorPath()
         color = newColor
     end
 
-    local okSet, setErr = pcall(function() color.RGBA = 'E628A0FF' end)
+    -- House box colour #00FF00 (was pink E628A0). The entry is still named
+    -- "Pink" internally; only its colour changed.
+    local okSet, setErr = pcall(function() color.RGBA = '00FF00FF' end)
     Printf('DeleteHardValues pink debug: set RGBA ok=%s err=%s', tostring(okSet), tostring(setErr))
 
     return 'DeleteHardValues.Pink'
