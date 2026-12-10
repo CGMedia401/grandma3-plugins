@@ -36,6 +36,15 @@ profiles, an RGB/White orientation confirm step (with independent
 invert X/Y), and green (#00FF00) CG-branded window chrome throughout, including a
 custom swatch-colored group-picker popup.
 
+## PixelGroupStoreV3
+Copy of PixelGroupStoreV2 with: Rayzor Blade L support (188 CH mode -
+RGB = `.1.1.1-6` + `.1.2.1-6` in one row, White = `.3.33-34` top row +
+`.3.1-32` bottom row; 140/76/28 CH not set up yet), AIR then FLOOR
+fixture prompts built into one Selection Grid (AIR on top, FLOOR below)
+and stored into one group, and green (#00FF00) window chrome. Strike M,
+JDC and Pixel Line IP behave exactly as in V2. V2 stays in the repo
+until V3 has been proven on the console.
+
 ## DeleteHardValues
 Scans every sequence/cue/cue-part for attribute values that are plain
 hard values (not linked to a preset or recipe) and writes a plain-text
