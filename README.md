@@ -50,6 +50,14 @@ Scans every sequence/cue/cue-part for attribute values that are plain
 hard values (not linked to a preset or recipe) and writes a plain-text
 report. Scan/report only - does not delete anything yet.
 
+## LumiNodeMonitor
+Discovers Luminex LumiNode nodes on the show network, shows every DMX
+port and its live source, and lets you change a port's label, protocol
+and universe from grandMA3 (via the LumiNode web API). Light on the
+node: one request at a time, port list re-read every 15 s, live signal
+status only when you press "Check Signal". Window layout, discovery and
+non-blocking HTTP adapted from Ian Peterson's Netron Monitor (CG copy).
+
 ---
 
 House box colour is #00FF00 (RGBA `00FF00FF`) - it replaced the old

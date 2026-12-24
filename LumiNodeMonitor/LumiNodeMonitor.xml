@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GMA3 DataVersion="2.4.2.2">
+    <UserPlugin Name="LumiNode Monitor" Version="0.3.0.0" Path="/LumiNodeMonitor">
+        <ComponentLua Name="LumiNodeMonitor" FileName="LumiNodeMonitor.lua" />
+    </UserPlugin>
+</GMA3>
