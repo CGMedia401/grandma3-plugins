@@ -59,6 +59,7 @@ status only when you press "Check Signal". Window layout, discovery and
 non-blocking HTTP adapted from Ian Peterson's Netron Monitor (CG copy).
 
 ---
+
 House box colour is #00FF00 (RGBA `00FF00FF`) - it replaced the old
 pink (`E628A0`). The colour entries are still named "Pink" inside the
 older plugins; only the colour value changed.
